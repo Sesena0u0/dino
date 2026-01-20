@@ -62,4 +62,5 @@ pub const BIRD_2: &str = "
    /  \\
 ";
 pub const BIRD_WIDTH: u16 = 6;
+#[allow(dead_code)]
 pub const BIRD_HEIGHT: u16 = 3;
